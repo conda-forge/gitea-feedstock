@@ -2,7 +2,7 @@ schema_version: 1
 
 context:
   name: gitea
-  version: "28.4.0"
+  version: "28.5.0"
 
 package:
   name: ${{ name|lower }}
@@ -10,7 +10,7 @@ package:
 
 source:
   url: https://github.com/go-gitea/${{ name }}/archive/v${{ version }}.tar.gz
-  sha256: bde39cf81d024884e5bc289bac0e5da2ddb021e21908b11041ec3276e37e5983
+  sha256: 20cd8ab03fbd50e1918f725043db06438453bf63b3fe3c9045d284715248b6f6
 
 build:
   # Can't currently build on Windows, but config is kept so we can try again in future
